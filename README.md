@@ -2,7 +2,7 @@
 
 Full-stack developer (.NET, Flutter, APIs) with a design background. I take projects from requirements to production on my own: backend, mobile, web, deployment and the UI and art. Open to remote full-stack roles.
 
-**Portfolio:** https://virender-portfolio.pages.dev · **LinkedIn:** https://www.linkedin.com/in/virender-hooda-51474433 · **Email:** virender_h@yahoo.in · Rohtak, Haryana
+**Portfolio:** https://virender-portfolio.pages.dev · **LinkedIn:** https://www.linkedin.com/in/virender-hooda-51474433 · **Email:** ilovevics143@gmail.com · Rohtak, Haryana
 
 ## Projects
 
